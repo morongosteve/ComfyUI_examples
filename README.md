@@ -90,6 +90,8 @@ Here are some more advanced examples:
 
 [Hunyuan3D 2.0](https://docs.comfy.org/tutorials/3d/hunyuan3D-2)
 
+[Latent Preview (drag .latent files to preview them)](latent_preview)
+
 ## Documentation
 
 #### [WIP Documentation](https://docs.comfy.org/)
